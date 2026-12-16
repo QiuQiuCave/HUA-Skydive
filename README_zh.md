@@ -1,5 +1,10 @@
 # HUA Skydive
 
+<p align="center">
+  <a href="docs/media/highlight.mp4"><img src="docs/media/highlight.webp" width="896" alt="HUA Skydive 双屏实录，G1 拿着红罐走向置物架"></a><br>
+  <a href="docs/media/highlight.mp4"><strong>▶ 观看有声精彩集锦</strong></a> · 1:41 · 1080p60 HDR · <a href="docs/media/highlight.mp4?raw=true">下载 MP4</a>
+</p>
+
 [English](README.md) · [控制台手册](docs/skydive_zh.md) · [G1 仿真资源](docs/g1-assets.md) · [授权与署名](NOTICE.md)
 
 在浏览器里用键盘和鼠标操控 MuJoCo 厨房中的 Unitree G1，也可以让 Skydive 操作同一个页面。仿真在 Apple Silicon Mac 或 Linux x86-64 电脑上本地运行。

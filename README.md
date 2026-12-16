@@ -1,5 +1,10 @@
 # HUA Skydive
 
+<p align="center">
+  <a href="docs/media/highlight.mp4"><img src="docs/media/highlight.webp" width="896" alt="HUA Skydive on two displays as G1 carries the red can to the pantry rack"></a><br>
+  <a href="docs/media/highlight.mp4"><strong>▶ Watch the highlight with sound</strong></a> · 1:41 · 1080p60 HDR · <a href="docs/media/highlight.mp4?raw=true">Download MP4</a>
+</p>
+
 [简体中文](README_zh.md) · [Operator guide](docs/skydive.md) · [G1 assets](docs/g1-assets.md) · [Licenses and credits](NOTICE.md)
 
 Drive a simulated Unitree G1 through a MuJoCo kitchen using the keyboard and mouse. You can also give a separate computer-use agent the same browser controls. The console runs locally on Apple Silicon and Linux x86-64.

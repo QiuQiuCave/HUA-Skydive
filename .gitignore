@@ -12,6 +12,7 @@
 *.stl
 *.STL
 *.mp4
+!/docs/media/highlight.mp4
 *.png
 !/hua/g1/kitchen/*.png
 *.zip
