@@ -1,0 +1,53 @@
+# Modified from HUA for the standalone HUA Skydive console. See NOTICE.md.
+# Machine-local review material and private simulation artifacts
+.local-review/
+.env*
+.venv*/
+*.key
+*.pem
+*.onnx
+*.pt
+*.npz
+*.pkl
+*.stl
+*.STL
+*.mp4
+*.png
+!/hua/g1/kitchen/*.png
+*.zip
+output/
+runs/
+*.log
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# Local UI tests, recordings and third-party runtimes
+node_modules/
+*.mov
+*.MOV
+*.webm
+*.m4v
+*.heic
+*.safetensors
+*.dylib
+*.so
+*.tar.gz
+*.tgz
+*.whl
+*.patch
+*.diff
+
+# Only the G1 model referenced by the verified rollout is distributed.
+!/g1_description/meshes/*.stl
+!/g1_description/meshes/*.STL
+!/policy/hua_loco/stable1000/actor.onnx
+!/policy/hua_loco/stable1000/parity.npz
+
+!/docs/media/console.png
+!/docs/media/spectator.png

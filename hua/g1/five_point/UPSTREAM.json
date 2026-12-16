@@ -1,0 +1,14 @@
+{
+  "publisher": "Archon Robotics",
+  "repository": "https://github.com/ArchonRobotics/anchor",
+  "revision": "6d8f0db5fec4d8196706e3183ef208bf4c934307",
+  "source_license": "Apache-2.0",
+  "source_archive_sha256": "d8e3b38a1b183aeee924c6195617d37afa35d760e657c0849c23874829fd690b",
+  "policy_license": "CC-BY-NC-4.0",
+  "policy_archive": "https://huggingface.co/ArchonRobotics/anchor/resolve/b63cbc26d96be4726896afafa8b116852252eca0/anchor_1_release_v0_policy.tar.gz",
+  "policy_archive_sha256": "c748503517cc7835870d6bcd411ddd3ba2cf09ebf7b3d9dee41a12242376498a",
+  "policy_directory": "policy/anchor_1_release_v0",
+  "executable": "deploy/target/release/anchor_offline_policy",
+  "schema": "anchor_offline_policy_v1",
+  "deployment_contract": "anchor_feedback_v1"
+}

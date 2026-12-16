@@ -1,0 +1,72 @@
+# Modified from HUA for the standalone HUA Skydive console. See NOTICE.md.
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hua-skydive"
+version = "0.1.0.dev0"
+description = "Browser control, spectator view and offline physics review for a simulated Unitree G1"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Ziyu Qiu" },
+    { name = "Ziyan Wang" },
+    { name = "Zhenxuan Ma" },
+    { name = "Haochen Niu" },
+    { name = "Zuxing Lu" },
+    { name = "Feihong Zhang" },
+    { name = "Yao Lyu" },
+    { name = "Xintao Yan" },
+]
+license = "Apache-2.0 AND BSD-3-Clause"
+license-files = ["LICENSE", "NOTICE.md", "g1_description/LICENSE.unitree_ros"]
+dependencies = ["numpy==1.26.4", "mujoco==3.3.7", "onnxruntime==1.29.0", "pillow>=10", "imageio-ffmpeg>=0.5"]
+keywords = ["robotics", "humanoid", "mujoco", "simulation", "skydive"]
+
+[project.scripts]
+hua-skydive = "hua.g1.__main__:console_main"
+hua-skydive-review = "hua.g1.skydive_review:main"
+
+[project.urls]
+Repository = "https://github.com/QiuQiuCave/HUA-Skydive"
+Documentation = "https://github.com/QiuQiuCave/HUA-Skydive/tree/main/docs"
+
+[project.optional-dependencies]
+# The 1.15.3 ARM wheel loads a PROPACK binary rejected by macOS 27's dyld.
+five-point = [
+    "scipy==1.17.1; sys_platform == 'darwin' and platform_machine == 'arm64' and python_version >= '3.11'",
+    "scipy==1.15.3; sys_platform != 'darwin' or platform_machine != 'arm64' or python_version < '3.11'",
+]
+g1 = []  # Compatibility with existing source installs.
+
+[tool.setuptools]
+packages = [
+    "hua",
+    "hua.profiles",
+    "hua.g1",
+    "hua.g1.five_point",
+    "hua.g1.resources.g1_description",
+    "hua.g1.resources.policy.hua_loco.stable1000",
+]
+include-package-data = false
+
+[tool.setuptools.package-dir]
+"hua.g1.resources.g1_description" = "g1_description"
+"hua.g1.resources.policy.hua_loco.stable1000" = "policy/hua_loco/stable1000"
+
+[tool.setuptools.package-data]
+"hua.g1.five_point" = ["kitchen.json", "UPSTREAM.json"]
+"hua.g1.resources.g1_description" = ["*.urdf", "LICENSE.unitree_ros", "meshes/*.STL", "meshes/*.stl"]
+"hua.g1.resources.policy.hua_loco.stable1000" = ["actor.onnx", "config.json", "parity.npz"]
+"hua.profiles" = ["*.json"]
+"hua.g1" = [
+    "live.html", "skydive.html", "spectator.html", "spectator_mac.swift",
+    "g1m04en.json", "s1_a_t5.json", "kitchen/scene.xml", "kitchen/*.png",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "C4"]

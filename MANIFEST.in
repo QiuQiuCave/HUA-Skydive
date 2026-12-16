@@ -1,0 +1,8 @@
+# Modified from HUA for the standalone HUA Skydive console. See NOTICE.md.
+include README_zh.md
+include hua/g1/kitchen/scene.xml hua/g1/kitchen/*.png
+recursive-include docs *.md *.svg *.webp
+recursive-include tests *.py
+include tools/check_g1_offline.sh
+include tools/HUA-Console.command tools/HUA-Dual.command tools/check_skydive_browser.cjs
+include docs/media/console.png docs/media/spectator.png
